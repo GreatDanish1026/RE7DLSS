@@ -1,4 +1,4 @@
-# RE7DLSS 2.0.3
+# RE7DLSS 2.1.0
 
 REFramework plugin for **Resident Evil 7** (current DirectX 12 version) that replaces the game's TAA
 with **NVIDIA DLSS** or **AMD FSR 3.1 / FSR 4**, and adds **DLSS or FSR frame generation** and
@@ -15,6 +15,8 @@ with it.
 
 ## What's new in 2.0
 
+- **2.1.0**: the render resolution no longer flips back and forth when something else changes the game's render scale (thanks colardocookie); Ray Reconstruction logs when and why it stops. (RE2DLSS, RE3DLSS and RE4DLSS 2.1 add path tracing; RE7's engine doesn't
+  have the path tracer, so RE7DLSS doesn't offer it.)
 - **2.0.3**: works with REFramework's stable release v1.5.9.1 too, and REFramework now comes
   with RE7DLSS.
   - **REFramework included** (nightly build 01467, `dinput8.dll`): the stable release v1.5.9.1
@@ -126,7 +128,7 @@ Settings, Status and Advanced tabs. They're saved in `RE7DLSS.ini` next to `re7.
 `RE7DLSS.addon64` and `reframework\plugins\RE7DLSS_Reflex.dll`). While `RE7DLSS.addon64` is still
 there, 2.0 stays off and says so in its menu section, so the two never run together.
 
-**With Fluffy Mod Manager**: put `RE7DLSS-2.0.3.zip` in Fluffy Mod Manager's `Games\RE7\Mods`
+**With Fluffy Mod Manager**: put `RE7DLSS-2.1.0.zip` in Fluffy Mod Manager's `Games\RE7\Mods`
 folder (or drag it onto the manager) and enable it. It installs into the game folder:
 
 - `reframework\plugins\RE7DLSS.dll` (the plugin: everything RE7DLSS does, including Reflex's
